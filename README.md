@@ -10,6 +10,8 @@ The `KCC` database contains the following tables:
 - **Orders**: Records order information (e.g., `OrderID`, `CustomerID`, `OrderTotal`, `OrderDate`).
 - **Order_Product**: Links orders to products with quantities (e.g., `OrderID`, `CookieID`, `Quantity`).
 
+![Entity-Relationship Diagram](https://github.com/NoirDOT/SQL-Exploratory-Data-Analysis/blob/61650dff51b3f897086e94d0085c468c3987f6c8/KCC-ERD.png)
+
 ## Prerequisites
 - A SQL database management system (e.g., SQL Server, MySQL, PostgreSQL) with the `KCC` database loaded.
 - Access to `INFORMATION_SCHEMA` for table and column metadata.
@@ -78,6 +80,8 @@ The `KCC` database contains the following tables:
   - **Top Customers by Sales**: Uses `ROW_NUMBER()` to rank customers by total order value.
   - **Sales by Country**: Uses `ROW_NUMBER()` to rank countries by total sales.
   - **Quantity Sold by Country**: Uses `ROW_NUMBER()` to rank countries by total quantity sold.
+
+![EDA Results Summary](https://github.com/NoirDOT/SQL-Exploratory-Data-Analysis/blob/61650dff51b3f897086e94d0085c468c3987f6c8/KCC-EDA.png)
 
 ## Notes
 - The script assumes accurate joins between tables (e.g., `CustomerID`, `OrderID`, `CookieID`). However, there’s a potential issue in the "Total Sales by Country" query where `o.OrderID = c.customerid` should likely be `o.CustomerID = c.CustomerID`.
